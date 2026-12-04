@@ -1,282 +1,225 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="index, follow">
-    <meta name="author" content="Estudio Jurídico Roan">
-    <meta name="geo.region" content="PE-PIU">
-    <meta name="geo.placename" content="Piura">
-    <meta name="description" content="Estudio Jurídico Roan en Piura, Perú. Abogada especialista en Derecho Civil, Penal, Laboral y de Familia. Asesoría legal, defensa judicial y conciliación extrajudicial. Consultas al 995248477.">
-    <title>Estudio Jurídico Roan | Abogados en Piura | Derecho Civil, Penal, Laboral y Familiar</title>
-    <link rel="canonical" href="https://estudiojuridicoroan.github.io/web/">
-    <!-- Datos estructurados -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "LegalService",
-        "name": "Estudio Jurídico Roan & Asociados",
-        "description": "Estudio de abogados en Piura especializado en Derecho Civil, Penal, Laboral y de Familia. Ofrecemos asesoría legal, defensa judicial y conciliación extrajudicial.",
-        "url": "https://estudiojuridicoroan.github.io/web/",
-        "telephone": "+51995248477",
-        "email": "abogadamariaroque@gmail.com",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Piura",
-            "addressRegion": "Piura",
-            "addressCountry": "PE"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "-5.194",
-            "longitude": "-80.632"
-        },
-        "openingHours": "Mo-Fr 09:00-18:00",
-        "priceRange": "$$",
-        "sameAs": [
-            "https://www.facebook.com/share/1B1RhXfiPV/",
-            "https://www.tiktok.com/@estudiojuridicoroan"
-        ],
-        "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Servicios Legales",
-            "itemListElement": [
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Derecho Civil", "url": "https://estudiojuridicoroan.github.io/web/derecho-civil.html" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Derecho de Familia", "url": "https://estudiojuridicoroan.github.io/web/derecho-de-familia.html" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Derecho Laboral", "url": "https://estudiojuridicoroan.github.io/web/derecho-laboral.html" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Derecho Penal", "url": "https://estudiojuridicoroan.github.io/web/derecho-penal.html" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Conciliación Extrajudicial", "url": "https://estudiojuridicoroan.github.io/web/conciliacion-extrajudicial.html" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asesoría Documentaria", "url": "https://estudiojuridicoroan.github.io/web/asesoria-documentaria.html" } }
-            ]
-        }
-    }
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Estilo para corregir cabecera fija (ajusta la altura según tu header real) -->
-    <style>
-        body {
-            padding-top: 80px; /* Espacio para header fijo */
-        }
-        .header {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-        }
-        /* Asegurar legibilidad en secciones oscuras si las hubiera */
-        .servicio-card, .perfil-card, .contacto-info, #contact-form {
-            color: white; /* texto oscuro sobre fondo claro */
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b34">
+  <meta name="description" content="Estudio Jurídico Roan & Asociados en Piura. Asesoría legal cercana y profesional en Derecho Civil, Familia, Penal, Laboral y conciliación.">
+  <title>Roan & Asociados | Estudio Jurídico en Piura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="header">
-        <div class="nav-container">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="img/logo.png" alt="Estudio Jurídico Roan - Abogados en Piura">
-                </a>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#perfil">Nosotros</a></li>
-                    <li><a href="#servicios">Servicios</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                </ul>
-            </nav>
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-handshake" viewBox="0 0 48 48">
+      <path d="m5 18 7-7 9 2 4 4 4-4 8-2 7 7-6 7-5 1-5 6-4-3-3 3-4-4-3 1-9-11Z"/>
+      <path d="m12 12-4-4M36 12l4-4M17 20l6 5m2-8 7 6m-17 4 5 5m5-3 4 4"/>
+    </symbol>
+    <symbol id="i-scales" viewBox="0 0 48 48">
+      <path d="M24 6v34M15 13h18M18 40h12M24 6l-2-3m2 3 2-3M15 13 8 27m7-14 7 14M33 13l-7 14m7-14 7 14M4 27h16c-1 5-4 8-8 8s-7-3-8-8Zm24 0h16c-1 5-4 8-8 8s-7-3-8-8Z"/>
+    </symbol>
+    <symbol id="i-people" viewBox="0 0 48 48">
+      <circle cx="24" cy="13" r="6"/><circle cx="10" cy="18" r="4"/><circle cx="38" cy="18" r="4"/>
+      <path d="M13 40v-7a11 11 0 0 1 22 0v7M2 39v-6a8 8 0 0 1 11-7m33 13v-6a8 8 0 0 0-11-7"/>
+    </symbol>
+    <symbol id="i-family" viewBox="0 0 48 48">
+      <circle cx="24" cy="12" r="5"/><circle cx="9" cy="18" r="4"/><circle cx="39" cy="18" r="4"/>
+      <path d="M14 40v-7a10 10 0 0 1 20 0v7M2 39v-6a7 7 0 0 1 9-7m35 13v-6a7 7 0 0 0-9-7"/>
+    </symbol>
+    <symbol id="i-gavel" viewBox="0 0 48 48">
+      <path d="m12 13 7-7 17 17-7 7L12 13Zm-4 4 7-7m10 20 7-7M7 41h35M18 37l13-13"/>
+    </symbol>
+    <symbol id="i-handcuffs" viewBox="0 0 48 48">
+      <circle cx="15" cy="27" r="9"/><circle cx="33" cy="27" r="9"/>
+      <path d="M22 27h4M11 27h8m10 0h8M15 18v-5m18 5v-5M12 11h6m12 0h6"/>
+    </symbol>
+    <symbol id="i-briefcase" viewBox="0 0 48 48">
+      <rect x="5" y="15" width="38" height="26" rx="3"/><path d="M17 15V9h14v6M5 25h38M20 25v5h8v-5"/>
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 48 48">
+      <path d="M6 8h25a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H18l-9 7v-7h-3a5 5 0 0 1-5-5V13a5 5 0 0 1 5-5Z"/>
+      <path d="M20 23h22a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-3v5l-7-5h-6"/>
+    </symbol>
+    <symbol id="i-cart" viewBox="0 0 48 48">
+      <path d="M5 8h5l5 23h23l6-17H12M18 38h.1M35 38h.1M17 25h23"/>
+      <circle cx="18" cy="38" r="3"/><circle cx="35" cy="38" r="3"/>
+    </symbol>
+    <symbol id="i-courthouse" viewBox="0 0 48 48">
+      <path d="m4 16 20-11 20 11H4Zm4 4h32M8 39h32M5 44h38M12 21v17m8-17v17m8-17v17m8-17v17"/>
+    </symbol>
+    <symbol id="i-more" viewBox="0 0 48 48">
+      <circle cx="10" cy="24" r="2.5"/><circle cx="24" cy="24" r="2.5"/><circle cx="38" cy="24" r="2.5"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 48 48">
+      <path d="M39 20c0 11-15 25-15 25S9 31 9 20a15 15 0 1 1 30 0Z"/><circle cx="24" cy="20" r="5"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 48 48">
+      <path d="m14 5 8 8-5 6a29 29 0 0 0 12 12l6-5 8 8-5 8C22 42 6 26 6 10l8-5Z"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 48 48">
+      <rect x="4" y="9" width="40" height="30" rx="3"/><path d="m6 12 18 15 18-15"/>
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 48 48">
+      <path d="M40 22a17 17 0 0 1-25 15L6 40l3-9A17 17 0 1 1 40 22Z"/>
+      <path d="M17 15c1-1 2 0 2 1l2 4c0 1-1 2-2 2 1 3 4 5 6 6 1-1 2-2 3-1l4 2c1 1 0 3-1 4-2 2-5 2-8 1-6-2-12-8-13-14-1-2 1-4 2-5Z"/>
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="m8 5 7 7-7 7"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Roan & Asociados, inicio">
+        <img src="img/logo-header.webp" alt="Roan & Asociados, Estudio Jurídico">
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-navigation" id="main-navigation" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#ubicaciones">Ubicaciones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="header-contact" href="https://wa.me/51995248477?text=Hola%2C%20quiero%20agendar%20una%20consulta." target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+        <span>995 248 477</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light">Estudio Jurídico Roan & Asociados</p>
+          <h1>Tu tranquilidad legal empieza con una buena orientación.</h1>
+          <p class="hero-tagline">Litigio con firmeza,<br>asesoría con humanidad.</p>
+          <a class="button button-gold" href="https://wa.me/51995248477?text=Hola%2C%20quiero%20agendar%20una%20consulta." target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+            Agenda tu consulta
+          </a>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <main>
-        <section id="inicio" class="hero">
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <h1>Estudio Jurídico Roan & Asociados</h1>
-                <p class="hero-subtitle"><strong>Litigio con Firmeza, Asesoría con Humanidad</strong></p>
-                <p>Abogados en Piura especializados en Derecho Civil, Penal, Laboral y Familia</p>
-                <a href="#servicios" class="btn">Conozca Nuestros Servicios</a>
-            </div>
-        </section>
+    <section class="values" aria-label="Nuestra forma de atender">
+      <div class="values-inner">
+        <article class="value-item">
+          <svg class="icon value-icon" aria-hidden="true"><use href="#i-handshake"></use></svg>
+          <div><h2>Cercanía</h2><p>Te escuchamos, comprendemos tu situación y te orientamos con claridad.</p></div>
+        </article>
+        <article class="value-item">
+          <svg class="icon value-icon" aria-hidden="true"><use href="#i-scales"></use></svg>
+          <div><h2>Compromiso</h2><p>Defendemos tus derechos con seriedad, ética y dedicación.</p></div>
+        </article>
+        <article class="value-item">
+          <svg class="icon value-icon" aria-hidden="true"><use href="#i-people"></use></svg>
+          <div><h2>Confianza</h2><p>Brindamos acompañamiento legal humano, transparente y responsable.</p></div>
+        </article>
+      </div>
+    </section>
 
-        <section id="perfil" class="perfil">
-            <h2 class="visually-hidden">Nuestro equipo legal</h2>
-            <div class="perfil-card">
-                <img src="img/abogada.png" alt="Abogada María Lizbeth Roque Ancajima, litigante y conciliadora en Piura">
-                <div>
-                    <h3>Abogada María Lizbeth Roque Ancajima</h3>
-                    <p><strong>Litigante – Conciliadora</strong> | ICAP 05437</p>
-                    <p>Especializada en <strong>Derecho Penal, Derecho Civil, Derecho Laboral y Derecho de Familia</strong>. Con amplia experiencia en tribunales y centros de conciliación en Piura.</p>
-                    <p>En Estudio Jurídico Roan ofrecemos asesoría legal personalizada, brindamos soluciones firmes con un enfoque humano.</p>
-                </div>
-            </div>
-            <div class="perfil-card">
-                <img src="img/abogado.png" alt="Luis Abraham Alvarado Sorroza, asistente legal en Estudio Jurídico Roan">
-                <div>
-                    <h3>Luis Abraham Alvarado Sorroza</h3>
-                    <p><strong>Asistente Legal</strong> | Titulado en Derecho y Ciencias Políticas - UPAO</p>
-                    <p>Apoyo jurídico en la elaboración de escritos, organización de documentación legal, control de plazos procesales y coordinación administrativa de casos en distintas áreas del Derecho.</p>
-                </div>
-            </div>
-        </section>
+    <section class="section specialties" id="servicios">
+      <div class="section-heading">
+        <p class="eyebrow">Áreas de práctica</p>
+        <h2>Nuestras especialidades</h2>
+        <p>Conoce las áreas en las que podemos orientarte.</p>
+      </div>
+      <div class="specialty-grid">
+        <a class="specialty-card" href="derecho-civil.html"><svg class="icon specialty-icon" aria-hidden="true"><use href="#i-gavel"></use></svg><span>Derecho Civil</span><svg class="icon card-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+        <a class="specialty-card" href="derecho-de-familia.html"><svg class="icon specialty-icon" aria-hidden="true"><use href="#i-family"></use></svg><span>Derecho de Familia</span><svg class="icon card-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+        <a class="specialty-card" href="derecho-penal.html"><svg class="icon specialty-icon" aria-hidden="true"><use href="#i-handcuffs"></use></svg><span>Derecho Penal</span><svg class="icon card-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+        <a class="specialty-card" href="derecho-laboral.html"><svg class="icon specialty-icon" aria-hidden="true"><use href="#i-briefcase"></use></svg><span>Derecho Laboral y Compliance</span><svg class="icon card-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+        <a class="specialty-card" href="conciliacion-extrajudicial.html"><svg class="icon specialty-icon" aria-hidden="true"><use href="#i-chat"></use></svg><span>Conciliación extrajudicial</span><svg class="icon card-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+        <a class="specialty-card" href="#contacto"><svg class="icon specialty-icon" aria-hidden="true"><use href="#i-cart"></use></svg><span>Derecho del consumidor</span><svg class="icon card-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+        <a class="specialty-card" href="#contacto"><svg class="icon specialty-icon" aria-hidden="true"><use href="#i-courthouse"></use></svg><span>Derecho administrativo</span><svg class="icon card-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+        <a class="specialty-card" href="asesoria-documentaria.html"><svg class="icon specialty-icon" aria-hidden="true"><use href="#i-more"></use></svg><span>Otros servicios legales</span><svg class="icon card-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg></a>
+      </div>
+    </section>
 
-        <section id="servicios" class="servicios">
-            <h2>Servicios Legales</h2>
-            <div class="servicios-grid">
-                <div class="servicio-card">
-                    <div class="servicio-icono">⚖️</div>
-                    <h3><a href="derecho-civil.html">Derecho Civil</a></h3>
-                    <p>Contratos, sucesiones, obligaciones y responsabilidad civil. Asesoría integral para personas y empresas en Piura. <a href="derecho-civil.html">Leer más</a></p>
-                </div>
-                <div class="servicio-card">
-                    <div class="servicio-icono">🏛️</div>
-                    <h3><a href="derecho-de-familia.html">Derecho de Familia</a></h3>
-                    <p>Divorcios, tenencia, alimentos, filiación y violencia familiar. Acompañamiento con sensibilidad y firmeza. <a href="derecho-de-familia.html">Leer más</a></p>
-                </div>
-                <div class="servicio-card">
-                    <div class="servicio-icono">💼</div>
-                    <h3><a href="derecho-laboral.html">Derecho Laboral</a></h3>
-                    <p>Despidos, contratos de trabajo, negociaciones colectivas y defensa del trabajador o empleador. <a href="derecho-laboral.html">Leer más</a></p>
-                </div>
-                <div class="servicio-card">
-                    <div class="servicio-icono">🔒</div>
-                    <h3><a href="derecho-penal.html">Derecho Penal</a></h3>
-                    <p>Defensa penal estratégica, asesoría a víctimas, delitos económicos y penitenciario. <a href="derecho-penal.html">Leer más</a></p>
-                </div>
-                <div class="servicio-card">
-                    <div class="servicio-icono">📊</div>
-                    <h3><a href="conciliacion-extrajudicial.html">Conciliación Extrajudicial</a></h3>
-                    <p>Soluciones rápidas y efectivas mediante el diálogo, evitando procesos judiciales largos. <a href="conciliacion-extrajudicial.html">Leer más</a></p>
-                </div>
-                <div class="servicio-card">
-                    <div class="servicio-icono">📝</div>
-                    <h3><a href="asesoria-documentaria.html">Asesoría Documentaria</a></h3>
-                    <p>Elaboración de contratos, testamentos, actas y documentos legales a medida. <a href="asesoria-documentaria.html">Leer más</a></p>
-                </div>
-            </div>
-        </section>
-
-        <section id="contacto" class="contacto">
-            <h2>Contacto</h2>
-            <div class="contacto-grid">
-                <div class="contacto-info">
-                    <p><strong>📞 Teléfono:</strong> <a href="tel:+51995248477">995 248 477</a> (también WhatsApp)</p>
-                    <p><strong>📍 Ubicación:</strong> Piura, Perú (atendemos previa cita)</p>
-                    <p><strong>✉️ Email:</strong> <a href="mailto:abogadamariaroque@gmail.com">abogadamariaroque@gmail.com</a></p>
-                    <div class="redes-sociales">
-                        <a href="https://wa.me/51995248477?text=Hola%2C%20me%20comunico%20desde%20la%20web" target="_blank" class="btn-redes whatsapp" rel="noopener noreferrer">
-                            <i class="fab fa-whatsapp"></i> WhatsApp
-                        </a>
-                        <a href="https://www.facebook.com/share/1B1RhXfiPV/" target="_blank" class="btn-redes facebook" rel="noopener noreferrer">
-                            <i class="fab fa-facebook-f"></i> Facebook
-                        </a>
-                        <a href="https://www.tiktok.com/@estudiojuridicoroan?_r=1&_t=ZS-940Vo5L2GHN" target="_blank" class="btn-redes tiktok" rel="noopener noreferrer">
-                            <i class="fab fa-tiktok"></i> TikTok
-                        </a>
-                        <a href="https://www.instagram.com/estudiojuridicoroan" target="_blank" class="btn-redes instagram" rel="noopener noreferrer">
-                            <i class="fab fa-instagram"></i> Instagram
-                        </a>
-                    </div>
-                </div>
-                <form action="https://formsubmit.co/estudiojuridicoroan@gmail.com" method="POST" id="contact-form">
-                    <input type="hidden" name="_subject" value="Nuevo mensaje desde la web">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_next" value="https://estudiojuridicoroan.github.io/web/gracias.html">
-                    <input type="hidden" name="_cc" value="estudiojuridicoroan@gmail.com">
-                    <input type="text" name="nombre" placeholder="Nombre" required>
-                    <input type="email" name="email" placeholder="Correo" required>
-                    <textarea name="mensaje" placeholder="Mensaje" required></textarea>
-                    <button type="submit">Enviar Mensaje</button>
-                    <div class="form-mensaje" id="form-mensaje"></div>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <p>© 2025 Estudio Jurídico Roan & Asociados — Todos los derechos reservados</p>
-            <nav>
-                <ul>
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#perfil">Nosotros</a></li>
-                    <li><a href="#servicios">Servicios</a></li>
-                    <li><a href="derecho-civil.html">Derecho Civil</a></li>
-                    <li><a href="derecho-de-familia.html">Derecho de Familia</a></li>
-                    <li><a href="derecho-laboral.html">Derecho Laboral</a></li>
-                    <li><a href="derecho-penal.html">Derecho Penal</a></li>
-                    <li><a href="conciliacion-extrajudicial.html">Conciliación</a></li>
-                    <li><a href="asesoria-documentaria.html">Asesoría Documentaria</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                </ul>
-            </nav>
+    <section class="team-section" id="equipo">
+      <div class="team-inner">
+        <div class="team-intro">
+          <p class="eyebrow eyebrow-light">Nuestro equipo</p>
+          <h2>Profesionales comprometidos con tu caso.</h2>
+          <span class="gold-rule" aria-hidden="true"></span>
         </div>
-    </footer>
+        <article class="team-card">
+          <img src="img/equipo-maria.jpg" alt="Dra. María Lizbeth Roque Ancajima">
+          <div class="team-card-copy">
+            <p class="team-role">Socia fundadora</p>
+            <h3>Dra. María Lizbeth Roque Ancajima</h3>
+            <p>Abogada y conciliadora extrajudicial</p>
+            <p class="team-registration">ICAP N.° 5437</p>
+          </div>
+        </article>
+        <article class="team-card">
+          <img src="img/equipo-luis.jpg" alt="Luis Abraham Alvarado Sorroza">
+          <div class="team-card-copy">
+            <p class="team-role">Asistente legal</p>
+            <h3>Luis Abraham Alvarado Sorroza</h3>
+            <p>Titulado en Derecho y Ciencias Políticas · UPAO</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-    <style>
-        .visually-hidden {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            border: 0;
-        }
-        /* BOTONES FLOTANTES */
-.redes-flotantes {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    z-index: 999;
-}
+    <section class="about-section" id="nosotros">
+      <div class="about-image">
+        <img src="img/ambiente-estudio.webp" alt="Detalle de escritorio y ambiente de trabajo jurídico">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">Sobre nosotros</p>
+        <h2>Nuestro enfoque</h2>
+        <p>Somos un estudio jurídico en Piura que brinda asesoría y defensa legal integral, con un enfoque técnico, ético y humano. Acompañamos a personas, familias y organizaciones en la solución de sus conflictos, con atención personalizada y estrategias jurídicas efectivas.</p>
+      </div>
+    </section>
 
-.float-btn {
-    width: 50px;
-    height: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    color: white;
-    font-size: 20px;
-    text-decoration: none;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    transition: transform 0.2s ease;
-}
+    <section class="locations-section" id="ubicaciones">
+      <div class="locations-title">
+        <p class="eyebrow">Piura, Perú</p>
+        <h2>Nuestras ubicaciones</h2>
+        <span class="gold-rule" aria-hidden="true"></span>
+      </div>
+      <a class="location-card" href="https://www.google.com/maps/search/?api=1&query=Urb.+Ignacio+Merino%2C+Mz.+N%2C+lote+27%2C+II+etapa%2C+Piura" target="_blank" rel="noopener noreferrer">
+        <svg class="icon location-icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+        <span><strong>Urb. Ignacio Merino</strong><small>Mz. N, lote 27, II etapa, Piura</small></span>
+      </a>
+      <a class="location-card" href="https://www.google.com/maps/search/?api=1&query=A.H.+L%C3%B3pez+Alb%C3%BAjar%2C+Mz.+K%2C+lote+14%2C+Piura" target="_blank" rel="noopener noreferrer">
+        <svg class="icon location-icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+        <span><strong>A.H. López Albújar</strong><small>Mz. K, lote 14, Piura</small></span>
+      </a>
+    </section>
 
-.float-btn:hover {
-    transform: scale(1.1);
-}
+    <section class="contact-band" id="contacto">
+      <div class="contact-message">
+        <p class="eyebrow eyebrow-light">Contáctanos</p>
+        <h2>Conversemos sobre tu caso.</h2>
+        <p>Estamos listos para orientarte.</p>
+      </div>
+      <a class="contact-method" href="tel:+51995248477"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><span>995 248 477</span></a>
+      <a class="contact-method contact-email" href="mailto:abogadamariaroque@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span>abogadamariaroque@gmail.com</span></a>
+      <a class="button button-gold contact-button" href="https://wa.me/51995248477?text=Hola%2C%20quiero%20agendar%20una%20consulta." target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+        Escríbenos por WhatsApp
+      </a>
+    </section>
+  </main>
 
-/* Colores por red */
-.whatsapp { background: #25D366; }
-.facebook { background: #1877F2; }
-.tiktok { background: #000000; }
-.instagram { 
-    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
-}
-    </style>
-    <!-- Botones flotantes -->
-    <div class="redes-flotantes">
-    <a href="https://wa.me/51995248477?text=Hola%2C%20me%20comunico%20desde%20la%20web" target="_blank" class="float-btn whatsapp">
-        <i class="fab fa-whatsapp"></i>
-    </a>
-    <a href="https://www.facebook.com/share/1B1RhXfiPV/" target="_blank" class="float-btn facebook">
-        <i class="fab fa-facebook-f"></i>
-    </a>
-    <a href="https://www.tiktok.com/@estudiojuridicoroan" target="_blank" class="float-btn tiktok">
-        <i class="fab fa-tiktok"></i>
-    </a>
-    <a href="https://www.instagram.com/estudiojuridicoroan" target="_blank" class="float-btn instagram">
-        <i class="fab fa-instagram"></i>
-    </a>
-</div>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio" aria-label="Volver al inicio"><img src="img/logo-header.webp" alt=""></a>
+    <nav class="footer-navigation" aria-label="Navegación del pie de página">
+      <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#equipo">Equipo</a><a href="#ubicaciones">Ubicaciones</a><a href="#contacto">Contacto</a>
+    </nav>
+    <p>Piura, Perú</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
